@@ -7,7 +7,9 @@ InstantConfigurationCopy provides a shortcut for finding and copying field confi
   
 See the screenshot. 
 
-![demo_instantConfigurationCopy](https://user-images.githubusercontent.com/16495903/188312546-c85d7f55-e4cd-4591-ac74-fb76e2e15a2d.png)
+![image](https://user-images.githubusercontent.com/16495903/222903637-080c1b3b-bc46-45ea-b74b-0c3a2a5fae4a.png)
+
+
 
 
 
